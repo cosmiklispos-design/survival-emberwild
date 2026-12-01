@@ -1,0 +1,29 @@
+// Emberwild tuning: one place holds every number the other files share, so a
+// balance change is a one-line edit here and never a hunt through the game.
+export const VIEW_W = 1280;
+export const VIEW_H = 800;
+export const WORLD_W = 2600;
+export const WORLD_H = 1800;
+export const STEP = 1 / 60;
+export const DAY_LENGTH = 150;
+export const NIGHT_START = 0.58;
+export const NIGHT_END = 0.96;
+export const PLAYER_SPEED = 230;
+export const PLAYER_RADIUS = 20;
+export const GATHER_RANGE = 90;
+export const GATHER_TIME = 0.55;
+export const CAMPFIRE_COST = { wood: 5, stone: 3 };
+export const SHELTER_COST = { wood: 8, stone: 0 };
+export const CAMPFIRE_LIGHT = 260;
+export const SHELTER_SAFE = 170;
+export const WOLF_SPEED = 150;
+export const WOLF_DAMAGE = 9;
+export const WOLF_ATTACK_COOLDOWN = 1.1;
+export const HUNGER_DRAIN = 100 / 170;
+export const BERRY_FOOD = 26;
+export const BERRY_HEAL = 6;
+export const FIRE_HEAL = 2.5;
+export const SHELTER_HEAL = 2.0;
+export const STARVE_DAMAGE = 3;
+export const TITLE = 'EMBERWILD';
+export const SUBTITLE = 'Survive the Night';
